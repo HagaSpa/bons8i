@@ -7,6 +7,6 @@
     "render": "node render.mjs"
   },
   "devDependencies": {
-    "puppeteer": "^25.0.0"
+    "puppeteer": "^26.0.0"
   }
 }
